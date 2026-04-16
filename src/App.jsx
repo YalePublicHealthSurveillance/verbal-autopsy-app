@@ -84,6 +84,7 @@ function RadioGroup({ options, value, onChange, name }) {
       {options.map((opt) => (
         <label
           key={opt.value}
+          onClick={() => onChange(opt.value)}
           style={{
             display: "flex",
             alignItems: "center",
